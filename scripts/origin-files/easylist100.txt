@@ -3,7 +3,7 @@
 ! Description: Filter composed of several other filters (AdGuard DNS filter, StevenBlack hosts, anti-AD, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2026-12-14T16:21:30.558Z
+! Last modified: 2026-12-16T17:04:42.420Z
 ! Compiled by @adguard/hostlist-compiler v1.0.38
 /^(a|c)\.[0-9a-f]{56}\.com$/
 /^139\.45\.19[5-7]\.\d{1,3}/
@@ -5976,6 +5976,7 @@
 ||actoemgb.com^
 ||actone.app^
 ||actonservice.com^
+||actonsoftware.com^
 ||mktg.actonsoftware.com^
 ||actordensfidessa.cfd^
 ||actoriends.info^
@@ -6216,7 +6217,6 @@
 ||tr.ad-stir.com^
 ||uev.ad-stir.com^
 ||ad.style^
-||ad-survey.com^
 ||sspmservice.ad-survey.com^
 ||sspservice.ad-survey.com^
 ||tracking.ad-survey.com^
@@ -10560,7 +10560,6 @@
 ||ak7ko01zs.com^
 ||aka-root.com^
 ||akadigital.vn^
-||onecollector.cloudapp.aria.akadns.net^
 ||aws-oreg-cali-virg.ag.innovid.com.akadns.net^
 ||ag.innovid.com.akadns.net^
 ||aws-oregon-california-virginia.dts.innovid.com.akadns.net^
@@ -13373,14 +13372,12 @@
 ||ut.iadsdk.apple.com^
 ||icloud.apple-*.cn^
 ||autolinkmaker.itunes.apple.com^
-||metrics.apple.com^
 ||news-app-events.apple.com^
 ||news-events.apple.com^
 ||news-sports-events.apple.com^
 ||notes-analytics-events.apple.com^
 ||icloud.apple-org.cn^
 ||searchads.apple.com^
-||securemetrics.apple.com^
 ||stocks-analytics-events.apple.com^
 ||supportmetrics.apple.com^
 ||weather-analytics-events.apple.com^
@@ -13767,8 +13764,6 @@
 ||aqcctacta.in^
 ||aqcolwxuzyjyg.space^
 ||aqczcwemqgiga.website^
-||vip.aqd103.xyz^
-||vip.aqdmv181.com^
 ||aqefcinrbylid.website^
 ||aqeognplbpirm.space^
 ||aqfzufahshuk.in^
@@ -14544,7 +14539,6 @@
 ||r1.ati.su^
 ||userdata.ati.su^
 ||aiseet.aa.atianqi.com^
-||gvod.aiseejapp.atianqi.com^
 ||aiseet.atianqi.com^
 ||livep.l.aiseet.atianqi.com^
 ||lives.l.aiseet.atianqi.com^
@@ -18205,7 +18199,6 @@
 ||ads.bing.com^
 ||adsdk.bing.net^
 ||adserver.bing.com^
-||telemetry.appex.bing.net^
 ||bat.bing.net^
 ||c.bing.com^
 ||commerce.bing.com^
@@ -34261,7 +34254,6 @@
 ||api.devexthub.com^
 ||devgit-whatsapp.com^
 ||devguardmap.org^
-||i.devhelm.io^
 ||pubsrv.devhints.io^
 ||devhost-whatsapp.com^
 ||ad.deviantart.com^
@@ -38934,6 +38926,7 @@
 ||elooksjustli.one^
 ||eloqua.com^
 ||now.eloqua.com^
+||t.eloqua.com^
 ||s323.t.eloqua.com^
 ||s1184.t.eloqua.com^
 ||s1325.t.eloqua.com^
@@ -41717,7 +41710,6 @@
 ||fairu-endpoint.com^
 ||fairu-endpoint.xyz^
 ||fairu-schnellvpn.com^
-||aura.fairyaura.com^
 ||fairycarboys.qpon^
 ||fairygaze.com^
 ||faisanbiotype.cfd^
@@ -46338,7 +46330,6 @@
 ||pl.spanel.gem.pl^
 ||gemanwnnxezww.website^
 ||analytics-api.gemcommerce.com^
-||m.gemhog.com^
 ||geminidshotgun.top^
 ||geminisailingzillion.com^
 ||geminiunix.click^
@@ -46735,7 +46726,6 @@
 ||getstats.org^
 ||e.getsteerco.com^
 ||getsthis.com^
-||e.gettankly.app^
 ||getter.cfd^
 ||getter.fun^
 ||gettermutchesspins.cyou^
@@ -47589,7 +47579,6 @@
 ||gm38duxoihbmy5o.icu^
 ||p.gm99.com^
 ||gma1.com^
-||gmad1.xyz^
 ||gmads.net^
 ||www.gmads.net^
 ||gmai.com^
@@ -49776,7 +49765,6 @@
 ||matomo.hanak-horses.eu^
 ||hananokai.tv^
 ||hanasrmt.ca^
-||j.handbooks.io^
 ||handbooksnapped.com^
 ||handbrake.es^
 ||handbrake.it^
@@ -50982,7 +50970,6 @@
 ||metrics1.data.hicloud.com^
 ||metrics2.data.hicloud.com^
 ||metrics3.data.hicloud.com^
-||metrics4.data.hicloud.com^
 ||metrics5.data.hicloud.com^
 ||metrics.data.hicloud.com^
 ||datacollector-*.dt.hicloud.com^
@@ -58973,7 +58960,6 @@
 ||xads.joboko.com^
 ||xmadsapi.joboko.com^
 ||www.jobomg.com^
-||e.jobpuffin.com^
 ||stats.jobrechnung.de^
 ||logs2.jobs.com^
 ||matomo.jobsflow.eu^
@@ -60643,7 +60629,6 @@
 ||k.keyade.com^
 ||keyakiaerogel.click^
 ||keyallocationscientific.com^
-||look-at.keyameleon.app^
 ||keyassumption.com^
 ||stats.keybaro.com^
 ||keybinary.com^
@@ -61030,7 +61015,6 @@
 ||kirkmenintinctalbinic.cyou^
 ||kirpankinky.cfd^
 ||analytics.services.kirra.nl^
-||kirsche9.live^
 ||kirschgown.qpon^
 ||kirtximywmile.site^
 ||kirujdgqpphgq.online^
@@ -62488,7 +62472,6 @@
 ||labanqueposttale.fr^
 ||labas-hl.de^
 ||labashl.de^
-||e.labcanary.com^
 ||metrics.labcorp.com^
 ||labeldollars.com^
 ||matomo.labellamoda.eu^
@@ -62536,7 +62519,6 @@
 ||ladenapp.com^
 ||ladepehe.fr^
 ||ladesona.com^
-||e.ladeworks.com^
 ||ladeykyxsaosi.site^
 ||ladgritperformed.com^
 ||ladhlbetxnjlm.space^
@@ -66748,7 +66730,6 @@
 ||wm.makeding.com^
 ||www.makeding.com^
 ||makeitmedia.fr^
-||t.makeitpdf.com^
 ||makeitunder.com^
 ||app3.makeitworkfaster.life^
 ||makemewin.club^
@@ -69046,13 +69027,10 @@
 ||v10.events.data.microsoft.com^
 ||v20.events.data.microsoft.com^
 ||settings-sandbox.data.microsoft.com^
-||settings-win.data.microsoft.com^
 ||settings-win-ppe.data.microsoft.com^
-||vortex.data.microsoft.com^
 ||vortex-sandbox.data.microsoft.com^
 ||web.vortex.data.microsoft.com^
 ||cn.vortex-win.data.microsoft.com^
-||vortex-win.data.microsoft.com^
 ||eu.vortex-win.data.microsoft.com^
 ||vortex-win-sandbox.data.microsoft.com^
 ||us.vortex-win.data.microsoft.com^
@@ -69085,7 +69063,6 @@
 ||i1.services.social.microsoft.com^
 ||spynet2.microsoft.com^
 ||spynetalt.microsoft.com^
-||corp.sts.microsoft.com^
 ||diagnostics.support.microsoft.com^
 ||telecommandsvc.microsoft.com^
 ||telemetry.microsoft.com^
@@ -69110,7 +69087,6 @@
 ||telemetry.urs.microsoft.com^
 ||telemetry.visualstudio.microsoft.com^
 ||microsoft-ware.com^
-||watson.microsoft.com^
 ||survey.watson.microsoft.com^
 ||microsoft-winupdate.com^
 ||statsfe1.ws.microsoft.com^
@@ -69235,7 +69211,6 @@
 ||mije.fr^
 ||mijifen.com^
 ||www.mijifen.com^
-||e.mijnstraks.nl^
 ||data.customermail.mijnxtra.be^
 ||mijqnkabhtbpj.website^
 ||www.mikaeljigmo.com^
@@ -69590,7 +69565,6 @@
 ||tracking.eu.miui.com^
 ||tracking.india.miui.com^
 ||inf.miui.com^
-||sa.api.intl.miui.com^
 ||activity.browser.intl.miui.com^
 ||api.brs.intl.miui.com^
 ||api.collect.data.intl.miui.com^
@@ -72668,7 +72642,6 @@
 ||nanbmxkvqrmjm.online^
 ||nanda.vn^
 ||logs.nandu.com^
-||wxviptz.nanerjia.com^
 ||nanesbewail.com^
 ||nang-cap-*^
 ||nang-cap-org^
@@ -74045,7 +74018,6 @@
 ||nghivugi92.com^
 ||nghnbogvkojlk.space^
 ||ngicwqnazmecv.online^
-||ev.nginxignition.app^
 ||ngjmbezvfwwmf.website^
 ||ngksmiemlxfik.website^
 ||nglmedia.com^
@@ -74193,7 +74165,6 @@
 ||nidakcdk.com^
 ||nidfipgitrdhj.space^
 ||nidolwfkiaw.in^
-||e.nidora.family^
 ||nie8fe9far.com^
 ||nieb57le3rfut6.cfd^
 ||nieceyapokseident.cyou^
@@ -79905,6 +79876,7 @@
 ||parse-whatsapp.com^
 ||api.parsely.com^
 ||cdn.parsely.com^
+||parsely.com^
 ||config.parsely.com^
 ||experiments.parsely.com^
 ||p1.parsely.com^
@@ -89228,7 +89200,6 @@
 ||rightmessage.com^
 ||tag.rightmessage.com^
 ||rightnative.com^
-||service.rightnativecontent.com^
 ||matomo.rightprotect.eu^
 ||rightstats.com^
 ||www.rightstats.com^
@@ -91237,11 +91208,9 @@
 ||dc.dqa.samsung.com^
 ||dls-ddc.dqa.samsung.com^
 ||insights.samsung.com^
-||nmetrics.samsung.com^
 ||openapi.samsung.com^
 ||orsdls.di.runestone.samsung.com^
 ||sca.samsung.com^
-||bigdata.ssp.samsung.com^
 ||ew1.reg.bigdata.ssp.samsung.com^
 ||samsungacr.com^
 ||log-1.samsungacr.com^
@@ -91306,7 +91275,6 @@
 ||osb-ussvc.samsungqbe.com^
 ||sspapi-prd.samsungrs.com^
 ||samsungtvads.com^
-||business.samsungusa.com^
 ||api-hub.samsungyosemite.com^
 ||us-api.samsungyosemite.com^
 ||samuel-beckett.site^
@@ -94552,7 +94520,6 @@
 ||skyblocker.me^
 ||skyblocker.st^
 ||skyblockprofileviewer.com^
-||e.skychapter.app^
 ||skydovemanit.com^
 ||skyeyvinculo.com^
 ||skyglue.com^
@@ -95343,7 +95310,6 @@
 ||cdn.snitcher.com^
 ||snitcher.com^
 ||radar.snitcher.com^
-||m.snitchmate.com^
 ||snitchmountain.com^
 ||snitchysaulie.com^
 ||snitzparsecs.cfd^
@@ -99251,7 +99217,6 @@
 ||mac.system-alert1.com^
 ||www.system-live-media.cz^
 ||system-update-new-2021.com^
-||system-update-new.com^
 ||systemads.net^
 ||systematixinfotech.fr^
 ||systeme-business.online^
@@ -105469,7 +105434,6 @@
 ||track.ugamezone.com^
 ||ugaombhsfshhw.site^
 ||ugazuogyeeadt.online^
-||think.ugc.ink^
 ||ugdkfgcxs.com^
 ||adsmind.ugdtimg.com^
 ||ugdtimg.com^
@@ -106186,7 +106150,6 @@
 ||hwstats.unity3d.com^
 ||ae.iads.unity3d.com^
 ||cdn.iads.unity3d.com^
-||iads.unity3d.com^
 ||gw-rv.iads.unity3d.com^
 ||icon-uap.iads.unity3d.com^
 ||img-dyn-uap.iads.unity3d.com^
@@ -113510,7 +113473,6 @@
 ||wstlfwsmibwkw.site^
 ||wstnipfjthtmg.online^
 ||wsurseonbhtvr.space^
-||update01.skyworth-cloud.com.wswebpic.com^
 ||piwik.wsws.org^
 ||wswsnews.net^
 ||wsxufppuayiui.online^
@@ -113837,7 +113799,6 @@
 ||wyhifdpatl.com^
 ||wyhxnsedjehwt.site^
 ||wyjvdqyexgomq.online^
-||wykop.pl$badfilter^
 ||wylct1tjdf.com^
 ||wyleseptarockaby.cfd^
 ||wylmptdfafbkh.site^
@@ -114589,7 +114550,6 @@
 ||mishop.cdn.pandora.xiaomi.com^
 ||de.pandora.xiaomi.com^
 ||dvb.pandora.xiaomi.com^
-||gallery.pandora.xiaomi.com^
 ||jellyfish.pandora.xiaomi.com^
 ||misc.pandora.xiaomi.com^
 ||mishop.pandora.xiaomi.com^
@@ -117268,7 +117228,6 @@
 ||youtransfer.net^
 ||youtuba.com^
 ||fcmatch.youtube.com^
-||s.youtube.com^
 ||visit.youtubeintro.online^
 ||matomo.youtubepisnicky.eu^
 ||youtubesave.org^
